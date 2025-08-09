@@ -44,8 +44,7 @@ This project was developed as a tribute to Pakistan Army's Operation Bunyan Al M
 ## 👨‍💻 Development & Mentorship
 
 **Developer:** Mehboob Ali Dars  
-**Mentorship:** LyceumERC - providing guidance and technical expertise  
-**Academic Institution:** The University of Modern Sciences, Tando Muhammad Khan
+**Mentorship:** Lyceumerce - providing guidance and technical expertise  
 
 ## 🙏 Special Acknowledgments
 
@@ -69,5 +68,6 @@ This project is dedicated to the brave soldiers of Pakistan Army and their unwav
 **Phone:** 0332-2847506
 
 ---
+
 
 *Made with 🇵🇰 for Pakistan Army*
